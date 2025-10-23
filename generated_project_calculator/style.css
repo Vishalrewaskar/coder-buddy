@@ -1,0 +1,97 @@
+/* Simple Calculator Styling */
+
+/* Reset and base styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Calculator container */
+.calculator {
+    max-width: 400px;
+    width: 100%;
+    margin: auto;
+    padding: 1rem;
+    background: #f5f5f5;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Display area */
+.display {
+    width: 100%;
+    min-height: 60px;
+    background: #222;
+    color: #fff;
+    font-size: 2rem;
+    text-align: right;
+    padding: 0.5rem;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+    overflow-x: auto;
+}
+
+/* Buttons grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+}
+
+/* General button style */
+.button,
+button {
+    padding: 1rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    background: #d1d1d6; /* default function style */
+    color: #000;
+}
+
+/* Operator buttons */
+.button.operator,
+button[data-operation] {
+    background: #ff9500;
+    color: #fff;
+}
+
+/* Function buttons */
+.button.function,
+button[data-function] {
+    background: #d1d1d6;
+    color: #000;
+}
+
+/* Hover & active states */
+button:hover {
+    filter: brightness(0.9);
+}
+button:active {
+    transform: scale(0.98);
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+    .display {
+        font-size: 1.5rem;
+    }
+    button {
+        font-size: 1rem;
+    }
+    .buttons {
+        gap: 0.3rem;
+    }
+}

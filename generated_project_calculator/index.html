@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display" id="display" aria-live="polite">0</div>
+        <div class="buttons">
+            <!-- Digit buttons 0-9 -->
+            <button type="button" data-digit="7" aria-label="Seven">7</button>
+            <button type="button" data-digit="8" aria-label="Eight">8</button>
+            <button type="button" data-digit="9" aria-label="Nine">9</button>
+            <button type="button" data-operation="÷" aria-label="Divide">÷</button>
+            <button type="button" data-digit="4" aria-label="Four">4</button>
+            <button type="button" data-digit="5" aria-label="Five">5</button>
+            <button type="button" data-digit="6" aria-label="Six">6</button>
+            <button type="button" data-operation="×" aria-label="Multiply">×</button>
+            <button type="button" data-digit="1" aria-label="One">1</button>
+            <button type="button" data-digit="2" aria-label="Two">2</button>
+            <button type="button" data-digit="3" aria-label="Three">3</button>
+            <button type="button" data-operation="−" aria-label="Subtract">−</button>
+            <button type="button" data-digit="0" aria-label="Zero">0</button>
+            <button type="button" data-digit="." aria-label="Decimal point">.</button>
+            <button type="button" data-function="equals" aria-label="Equals">=</button>
+            <button type="button" data-function="clear" aria-label="Clear">C</button>
+            <button type="button" data-function="delete" aria-label="Delete">⌫</button>
+            <button type="button" data-function="history" aria-label="Toggle History">History</button>
+        </div>
+        <div id="history" class="history" style="display:none;"></div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
